@@ -46,5 +46,3 @@ Root components are organised thusly:
 - `/messages/:recipientId`
   - `MessagesIndex`
     - `MessagesIndexItem`
-
-[continue...]

@@ -7,6 +7,7 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
+| `bio`             | string    | can be null               |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -79,6 +80,7 @@
 | `sender_id`    | integer   | not null, indexed, foreign key |
 | `recipient_id` | integer   | not null, indexed, foreign key |
 | `body`         | text      | not null                       |
+| `deleted`      | boolean   | not null, default false        |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
