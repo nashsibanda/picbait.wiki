@@ -14,8 +14,16 @@
   - _Images can be geotagged._
 - **Feed**
   - Users get a custom feed of images posted by people they follow.
-  - Feed is infinitely scrolling.
+  - _Feed is infinitely scrolling._
 - **Comments**
   - Users can comment on images.
-  - _Users can like comments._
+  - Users can reply to other comments one level deep.
   - Comments include links to commenter profiles.
+  - _Users can like comments._
+  - _Users can link to other users using an @username tag_
+
+## Design
+
+- Responsive, mobile-friendly.
+- Clean, minimalist design.
+- Single key colour.
