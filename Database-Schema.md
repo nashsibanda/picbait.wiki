@@ -53,6 +53,7 @@
 | ------------------- | --------- | ------------------------------ |
 | `id`                | integer   | not null, primary key          |
 | `commenter_id`      | integer   | not null, indexed, foreign key |
+| `post_id`           | integer   | not null, indexed, foreign key |
 | `body`              | string    | not null                       |
 | `parent_comment_id` | integer   | can be null                    |
 | `created_at`        | datetime  | not null                       |
