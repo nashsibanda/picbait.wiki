@@ -14,6 +14,7 @@
 - `GET /api/users/:id` - returns user information for user profile, with user bio
 - `POST /api/users` - sign up new user
 - `PATCH /api/users/:id` - edit user information
+- `DELETE /api/users/:id` - delete user profile
 
 ### `session`
 
